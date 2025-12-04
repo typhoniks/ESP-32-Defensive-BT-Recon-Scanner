@@ -1,6 +1,6 @@
 /*
  * Project: Advanced Defensive Bluetooth Recon Scanner for ESP32
- * Author: Oxalate Academy / TYPHONISK (OCSALY.COM)
+ * Author: Ocsaly Academy | Typhoniks (OCSALY.COM)
  * Description: This scanner uses Bluetooth Classic (BT) on the ESP32 to passively
  * monitor and analyze nearby devices. It goes beyond simple discovery by
  * calculating approximate distance, tracking signal stability, assigning a
