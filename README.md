@@ -78,3 +78,10 @@ Last Seen:                1 sec
 
 ***
 *Created by Typhoniks - https://ocsaly.com
+
+
+---
+
+## Learn hardware and wireless security hands-on
+
+This project comes from what we teach at **[Ocsaly Academy](https://ocsaly.com/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=btscan_footer)**: practical courses on ethical hacking, radio and car hacking, built around small do-it-yourself tools like this one. **[See the courses](https://ocsaly.com/courses/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=btscan_courses)**
